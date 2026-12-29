@@ -1,0 +1,19 @@
+# High-risk paths that always require human review before merge.
+# Replace @owners with your real GitHub team/user handles before enabling branch protection.
+
+# Database schema, RLS, triggers, and privileged RPCs
+/supabase/migrations/      @owners
+/supabase/PROVISION_ADMIN.md @owners
+
+# Server-side Edge Functions, Gemini integration, and auth helpers
+/supabase/functions/       @owners
+
+# Client authentication, admin console, and security-sensitive rendering
+/src/components/auth/      @owners
+/src/components/admin/     @owners
+/src/components/ui/MarkdownRenderer.tsx @owners
+/src/hooks/useDocuments.ts @owners
+
+# CI/CD and environment configuration
+/.github/                  @owners
+/.env.example              @owners

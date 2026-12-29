@@ -1,0 +1,8 @@
+[DEMO SAMPLE ONLY — PRIVATE STUDENT NOTE FOR ISOLATION & SHARING WORKFLOW TESTING]
+
+1. Personal Revision Reminders
+My midterm goal is to finish Unit 1 linked list reversals by Wednesday evening.
+I should review BST insertion edge cases before Friday's demo lab session.
+
+2. Study Group Note
+Demo study group token: ALPHA-PRIVATE-9421 (use this unique phrase to verify that Student B cannot retrieve Student A's private document!).
