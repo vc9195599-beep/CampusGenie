@@ -1,0 +1,40 @@
+{
+  "name": "campusgenie-assistance",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "test": "node --test supabase/tests/chunking.test.mjs supabase/tests/rag.test.mjs supabase/tests/security_and_safety.test.mjs supabase/tests/image_and_translation.test.mjs supabase/tests/smart_study.test.mjs supabase/tests/smart_pyq.test.mjs supabase/tests/migrations.test.mjs supabase/tests/qa_quality_gates.test.mjs",
+    "test:coverage": "node --test --experimental-test-coverage supabase/tests/chunking.test.mjs supabase/tests/rag.test.mjs supabase/tests/security_and_safety.test.mjs supabase/tests/image_and_translation.test.mjs supabase/tests/smart_study.test.mjs supabase/tests/smart_pyq.test.mjs supabase/tests/migrations.test.mjs supabase/tests/qa_quality_gates.test.mjs",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "^4.4.0",
+    "@supabase/supabase-js": "^2.121.0",
+    "lucide-react": "^0.511.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "react-markdown": "^10.1.0",
+    "react-router-dom": "^7.6.0",
+    "remark-gfm": "^4.0.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.25.0",
+    "@tailwindcss/vite": "^4.1.6",
+    "@types/react": "^19.1.2",
+    "@types/react-dom": "^19.1.2",
+    "@vitejs/plugin-react": "^4.4.1",
+    "eslint": "^9.25.0",
+    "eslint-plugin-react-hooks": "^5.2.0",
+    "eslint-plugin-react-refresh": "^0.4.19",
+    "globals": "^16.0.0",
+    "tailwindcss": "^4.1.6",
+    "typescript": "~5.8.3",
+    "typescript-eslint": "^8.30.1",
+    "vite": "^6.3.5"
+  }
+}
